@@ -3,7 +3,7 @@ You can soul enchant your items to break the boundaries of the classic Minecraft
 ## Soul Enchanting
 By soul enchanting an enchanted book, you are able to increase the level of the first enchantment on it by one.
 ### Structure
-The structure is composed of 
+The structure is composed of:
 * 1 [Crying Obsidian](https://minecraft.gamepedia.com/Crying_Obsidian)
 * 4 [Netherite Block](https://minecraft.gamepedia.com/Block_of_Netherite)
 * 4 [Soul Soil](https://minecraft.gamepedia.com/Soul_Soil)
