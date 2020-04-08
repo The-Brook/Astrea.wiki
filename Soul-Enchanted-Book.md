@@ -1,2 +1,1 @@
-# Soul Enchanted Book
 **Soul Enchanted Books** are created by [soul enchanting](https://github.com/The-Brook/Astrea/wiki/Soul-Enchanting). They be used to enchant items through [soul forging](https://github.com/The-Brook/Astrea/wiki/Soul-Forging).
