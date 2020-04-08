@@ -19,7 +19,7 @@ The structure is composed of:
 
 ## Ritual
 For the ritual you will need:
-* 1 compatible item
+* 1 [compatible item](https://github.com/The-Brook/Astrea/wiki/List-of-items-compatible-with-soul-forging)
 * 1 [Soul Enchanted Book](https://github.com/The-Brook/Astrea/wiki/Soul-Enchanted-Book)
 Drop these items on the [Crying Obsidian](https://minecraft.gamepedia.com/Crying_Obsidian). The [Soul Enchanted Book](https://github.com/The-Brook/Astrea/wiki/Soul-Enchanted-Book) will be consumed.
 
