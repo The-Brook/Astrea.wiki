@@ -15,7 +15,7 @@ The structure is composed of:
 ## Ritual
 For the ritual you will need:
 * 1 [Enchanted Book](https://minecraft.gamepedia.com/Enchanted_Book)
-* 1 [Netherite Ingot](https://minecraft.gamepedia.com/Netherite_Ingot)
-Drop these items on the [Crying Obsidian](https://minecraft.gamepedia.com/Crying_Obsidian). The [Netherite Ingot](https://minecraft.gamepedia.com/Netherite_Ingot) will be consumed. After the ritual has finished, you will get a Soul Enchanted Book.
+* 1 [Diamond](https://minecraft.gamepedia.com/Diamond)
+Drop these items on the [Crying Obsidian](https://minecraft.gamepedia.com/Crying_Obsidian). The [Diamond](https://minecraft.gamepedia.com/Diamond) will be consumed. After the ritual has finished, you will get a Soul Enchanted Book.
 
 ![Soul Enchanting Ritual](https://github.com/The-Brook/Astrea/blob/master/images/soul_enchanting.png?v=4&s=25)
