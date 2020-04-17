@@ -15,4 +15,4 @@ For the best experience we recommend to use the following chat settings :
 * **Line Spacing**: 50%
 * **Focused Height**: _As you want_
 * **Narrator**: _As you want_
-* **Reduced Debug Info**: _As you want:
+* **Reduced Debug Info**: _As you want_
