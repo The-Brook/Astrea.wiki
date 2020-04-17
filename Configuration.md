@@ -1,0 +1,1 @@
+You can configure Astrea by enabling or disabling modules or sub-modules.
