@@ -1,5 +1,4 @@
-You can configure Astrea by enabling or disabling modules or sub-modules.
-
+# For users
 ## Chat settings
 For the best experience we recommend to use the following chat settings :
 * **Chat**: Shown
@@ -16,3 +15,9 @@ For the best experience we recommend to use the following chat settings :
 * **Focused Height**: _As you want_
 * **Narrator**: _As you want_
 * **Reduced Debug Info**: _As you want_
+
+# For administrators
+## Add another administrator
+You can run the command :
+
+`/tag [player] add astreaAdmin`
