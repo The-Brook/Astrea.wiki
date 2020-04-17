@@ -12,7 +12,7 @@ For the best experience we recommend to use the following chat settings :
 * **Colors**: ON
 * **Prompt on Links**: _As you want_
 * **Text Background Opacity**: _As you want_
-* **Line Spacing**: 50%
+* **Line Spacing**: 25%
 * **Focused Height**: _As you want_
 * **Narrator**: _As you want_
 * **Reduced Debug Info**: _As you want_
