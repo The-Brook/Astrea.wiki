@@ -1,4 +1,3 @@
-# Soul Enchanting
 You can soul enchant your items to break the boundaries of the classic Minecraft enchanting. By that way, you can obtain Soul Enchanted Books
 ## Soul Enchanting
 By soul enchanting an enchanted book, you are able to increase the level of the first enchantment on it by one.
