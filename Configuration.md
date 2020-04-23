@@ -21,3 +21,8 @@ For the best experience we recommend to use the following chat settings :
 You can run the command :
 
 `/tag [player] add astreaAdmin`
+
+## Create an installation function
+You can create an installation function that you can execute to automate the installation of the modules. You just have to use this command for each module you want to enable:
+
+`/function astrea:[module]/install`
