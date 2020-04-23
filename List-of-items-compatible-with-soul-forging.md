@@ -12,3 +12,4 @@
 * Netherite Leggings
 * Netherite Boots
 * Shield
+* Elytra
